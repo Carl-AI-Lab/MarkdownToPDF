@@ -1,0 +1,2 @@
+markdown>=3.0
+playwright>=1.0
